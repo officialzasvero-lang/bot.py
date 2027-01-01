@@ -278,6 +278,22 @@ data = {"videos": {
 if os.path.exists(DATA_FILE):
     with open(DATA_FILE) as f:
         data.update(json.load(f))
+LINKS = [
+    "https://t.me/+t98-HD5lrRQyN2M9",  # 1
+    "https://t.me/+K1I8TP8q5XJjMmVl",  # 2
+    "https://t.me/+qT94qdxfk5NiNDk1",  # 3
+    "https://t.me/+S78zvrnOk7szMDM1",  # 4
+    "https://t.me/+nOJpIfiyv7BkMjZl",  # 5
+    "https://t.me/+y9Yy8xMrD5xmZGY1",  # 6
+    "https://t.me/+dsiQXtxb_6o5ODZl",  # 7
+    "https://t.me/+T6-zA3QPJQo5ZmQ1",  # 8
+    "https://t.me/+Q0vMcR3EM1ozYjNl",  # 9
+    "https://t.me/+Q0vMcR3EM1ozYjNl",  # 10
+    "https://t.me/+Q0vMcR3EM1ozYjNl",  # 11
+]
+for i, (name, link) in enumerate(zip(PACKS, LINKS), 1):
+    data["links"][str(i)] = link
+    data["links"][name] = link
 
 
 def save():
