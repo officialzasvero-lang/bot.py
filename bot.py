@@ -282,6 +282,7 @@ LINKS = [
     "https://t.me/+t98-HD5lrRQyN2M9",  # 1
     "https://t.me/+K1I8TP8q5XJjMmVl",  # 2
     "https://t.me/+qT94qdxfk5NiNDk1",  # 3
+    "https://t.me/+G-A1t_81HfxkNGI1",  # 4
     "https://t.me/+S78zvrnOk7szMDM1",  # 4
     "https://t.me/+nOJpIfiyv7BkMjZl",  # 5
     "https://t.me/+y9Yy8xMrD5xmZGY1",  # 6
