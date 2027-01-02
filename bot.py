@@ -273,7 +273,7 @@ data = {"videos": {
         "BAACAgUAAxkBAAOvazfOSqCW04b4QNoZC8C_nQWKHUwAArIiAAIFZ4BVfxW0eIY30EY9BA",
     ],
 }, "links": {},
-    "image": "AgACAgUAAxkBAAO0azfPO4JzgdRDdSzvFczEhtw--EIAAnwWaxuQjMFVEjGu-YfszcEBAAMCAAN4AAM9BA",
+    "image": "AgACAgUAAxkBAAMXazjqvorebkd33JXag8AeK2OcI60AAgYWaxux58hVFedsPCrBGkEBAAMCAAN5AAM9BA",
     "bought": {}}
 if os.path.exists(DATA_FILE):
     with open(DATA_FILE) as f:
