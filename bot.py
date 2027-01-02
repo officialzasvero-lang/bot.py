@@ -12,7 +12,7 @@ from telegram.ext import (Application, CallbackQueryHandler, CommandHandler,
 
 # ========== SETTINGS ==========
 BOT_TOKEN = os.environ["BOT_TOKEN"]
-ADMIN_ID = 6810142225
+ADMIN_ID = 6942980345
 GROUP_ID = -5353132886
 UPI_ID = "kingbano@fam"
 
