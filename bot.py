@@ -296,7 +296,9 @@ for i, (name, link) in enumerate(zip(PACKS, LINKS), 1):
     data["links"][str(i)] = link
     data["links"][name] = link
 
-
+VIDEO = "BAACAgUAAxkBAAMfazjseNcgBsxd92LOvQu397zRjlwAArIiAAIFZ4BVN_cWCioPsUM9BA"
+for videos in data["videos"].values():
+    videos[:] = [VIDEO]
 def save():
     with open(DATA_FILE, "w") as f:
         json.dump(data, f)
